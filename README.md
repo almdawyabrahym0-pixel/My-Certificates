@@ -37,7 +37,7 @@ From Edraak, HP LIFE and M3aarf, in Arabic and English. Titles as printed, newes
 
 ## Other
 
-`Data Analyst/Ibrahim_Al-Maadawi.jpg` is my profile photo.
+`Assets/Ibrahim_Al-Maadawi.jpg` is my profile photo.
 
 ## Author
 
