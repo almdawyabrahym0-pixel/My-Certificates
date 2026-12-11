@@ -21,7 +21,7 @@ Titles, dates and certificate numbers are as printed on the documents, newest fi
 
 Grouped by the platform named on the certificate itself, not by file name. Where a certificate is sponsored, the sponsor is noted next to the issuer; the platform that issued it decides the group.
 
-### Edraak — إدراك (11)
+### Edraak — 11 certificates
 
 | Date | Certificate | Issuer | File |
 | --- | --- | --- | --- |
@@ -37,27 +37,27 @@ Grouped by the platform named on the certificate itself, not by file name. Where
 | 17 Jul 2025 | Emotional Intelligence and the Community (English) | Edraak | [pdf](Soft%20skills/Edraak/%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B9%D8%A7%D8%B7%D9%81%D9%8A%20%D9%88%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%85%D8%B9%20%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A.pdf) |
 | 17 Jul 2025 | الذكاء العاطفي والمجتمع (Arabic) | Edraak | [pdf](Soft%20skills/Edraak/%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B9%D8%A7%D8%B7%D9%81%D9%8A%20%D9%88%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%85%D8%B9%20%D8%B9%D8%B1%D8%A8%D9%8A.pdf) |
 
-### HP LIFE (2)
+### HP LIFE — 2 certificates
 
 | Date | Certificate | Issuer | File |
 | --- | --- | --- | --- |
 | 8 Nov 2024 | إدارة مشاريع Agile (Arabic) | HP LIFE, HP Foundation | [pdf](Soft%20skills/HP-LIFE/%D8%A7%D8%AF%D8%A7%D8%B1%D9%87%20%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9%20Agile%20-%20HP%20LIFE.pdf) |
 | 8 Nov 2024 | كتابة السيرة الذاتية وإجراء المقابلات الوظيفية (Arabic) | HP LIFE, HP Foundation | [pdf](Soft%20skills/HP-LIFE/%D9%83%D8%AA%D8%A7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%B3%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B0%D8%A7%D8%AA%D9%8A%D8%A9%20%D9%88%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%A8%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D9%88%D8%B8%D9%8A%D9%81%D9%8A%D8%A9%20-%20HP%20LIFE.pdf) |
 
-### M3aarf — معارف (2)
+### M3aarf — 2 certificates
 
 | Date | Certificate | Issuer | File |
 | --- | --- | --- | --- |
 | 12 Jan 2025 | Presentation and presentation skills (English, Cert No. 006ce3f6) | M3aarf | [pdf](Soft%20skills/M3aarf/%D9%85%D9%87%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D8%B1%D8%B6%20%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85%20%D8%A7%D9%84%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A.pdf) |
 | 12 Jan 2025 | مهارات العرض الفعال والتقديم (Arabic, Cert No. c718abfd) | M3aarf | [pdf](Soft%20skills/M3aarf/%D9%85%D9%87%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D8%B1%D8%B6%20%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85%20%D8%B9%D8%B1%D8%A8%D9%8A.pdf) |
 
-### Edlal — إدلال (1)
+### Edlal — 1 certificate
 
 | Date | Certificate | Issuer | File |
 | --- | --- | --- | --- |
 | 17 Jan 2025 | القيادة وتحليل المشاكل واتخاذ القرار (Arabic) | Edlal (منصة إدلال) | [pdf](Soft%20skills/Edlal/%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%AF%D9%87%20%D9%88%D8%AA%D8%AD%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D9%83%D9%84%20%D9%88%D8%A7%D8%AA%D8%AE%D8%A7%D8%B0%20%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%B1.pdf) |
 
-### DEPI, delivered by Berlitz (1)
+### DEPI, delivered by Berlitz — 1 certificate
 
 | Date | Certificate | Issuer | File |
 | --- | --- | --- | --- |
