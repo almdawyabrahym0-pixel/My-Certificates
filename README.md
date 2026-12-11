@@ -1,6 +1,8 @@
 # My Certificates
 
-Professional certificates and course credentials, kept here as PDFs and images and organised by topic, then by the platform that issued them.
+Course certificates in data analysis and soft skills, kept as PDFs and images.
+
+One folder per issuing platform: **Edraak**, **HP LIFE**, **Maaref** and **Edlal** under `Soft skills/`, **DEPI** for the Digital Egypt Pioneers Initiative, and **Events** and **Marketing** for the rest.
 
 ```
 My-Certificates/
@@ -15,8 +17,6 @@ My-Certificates/
   Marketing/
   Assets/
 ```
-
-File names are in English so the folder reads without Arabic: the course title, then `_EN` or `_AR` where the same course exists in both languages, then the month of issue as `YYYY-MM`. Titles, dates and certificate numbers in the tables are as printed on the documents.
 
 ## Soft skills
 
@@ -72,6 +72,10 @@ Digital Egypt Pioneers Initiative, Ministry of Communications and Information Te
 | --- | --- | --- | --- |
 | 24 Nov 2026 | 7D Summit 2026 — Certificate of Participation | 7D Summit, main partner ZaWolf, with 7D Hub and the Ministry of Communications | [image](Events/7D_Summit_2026_Certificate_of_Participation.jpg) |
 | 11 Dec 2026 | LinkedIn Content and Creative Design Certification (valid to 11 Dec 2028, No. nmpkzhfi58fs) | LinkedIn Marketing Academy — [verify](https://training.marketing.linkedin.com/verify/nmpkzhfi58fs) | [pdf](Marketing/LinkedIn_Content_and_Creative_Design_Certification_2026.pdf) |
+
+## File names
+
+File names are in English so the folder reads without Arabic: the course title, then `_EN` or `_AR` where the same course exists in both languages, then the month of issue as `YYYY-MM`. Titles, dates and certificate numbers in the tables are as printed on the documents.
 
 ## Other
 
